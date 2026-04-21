@@ -1,0 +1,7 @@
+C:\Users\us store plus\Desktop\Homeworkk_2 - Copy\obj\Debug\Homeworkk_2.csproj.AssemblyReference.cache
+C:\Users\us store plus\Desktop\Homeworkk_2 - Copy\obj\Debug\Homeworkk_2.CreateAccount.resources
+C:\Users\us store plus\Desktop\Homeworkk_2 - Copy\obj\Debug\Homeworkk_2.Form1.resources
+C:\Users\us store plus\Desktop\Homeworkk_2 - Copy\obj\Debug\Homeworkk_2.GameForm.resources
+C:\Users\us store plus\Desktop\Homeworkk_2 - Copy\obj\Debug\Homeworkk_2.Properties.Resources.resources
+C:\Users\us store plus\Desktop\Homeworkk_2 - Copy\obj\Debug\Homeworkk_2.csproj.GenerateResource.cache
+C:\Users\us store plus\Desktop\Homeworkk_2 - Copy\obj\Debug\Homeworkk_2.csproj.CoreCompileInputs.cache
